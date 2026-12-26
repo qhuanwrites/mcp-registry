@@ -1,0 +1,19 @@
+name: strata-solana-tools
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - crypto
+    - solana
+    - token-safety
+    - remote
+about:
+  title: Strata Solana Tools
+  description: "Solana token due diligence for AI agents: mint and freeze authority, Token-2022 extensions, top-10 holder share, a 0-100 risk score, DEX market data, wallet portfolios and text readability."
+  icon: https://strataagent.pythonanywhere.com/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://strataagent.pythonanywhere.com/mcp
